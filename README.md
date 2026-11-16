@@ -8,7 +8,7 @@
 
 Give it a one-line premise. It picks the right genre recipe, pulls model passages from a curated public-domain library, plans the outline, drafts chapter by chapter, and scores its own work. You get a manuscript you can actually edit, not 40 pages of "it was a dark and stormy night."
 
-**🔗 Website & key issuance:** https://proseify.xyz
+**🔗 Website & docs:** [proseify.xyz](https://proseify.xyz) · [AI Book Writer](https://proseify.xyz/ai-book-writer) · [How to Write a Book with AI](https://proseify.xyz/ideas/write-a-book-with-ai)
 
 [![Listed on mcpservers.org](https://mcpservers.org/badge.svg)](https://mcpservers.org/servers/dionisselami/proseify-mcp) [![M8ven Score](https://m8ven.ai/badge/mcp/dionisselami/proseify-mcp)](https://m8ven.ai/mcp/dionisselami-proseify-mcp-1eqk6e)
 
@@ -137,7 +137,10 @@ public domain (mostly Project Gutenberg-sourced).
 ## Links
 
 - **Site / sign-up:** https://proseify.xyz
+- **AI Book Writer:** https://proseify.xyz/ai-book-writer
+- **Writing workflow guide:** https://proseify.xyz/ideas/write-a-book-with-ai
 - **Agent SDK (filled-in config for your key):** https://proseify.xyz/agent
+- **Unedited pipeline library (free chapters):** https://proseify.xyz/library/
 - **Terms** · **Privacy** · **Refund policy** — footer of every page on the site
 - **Support:** support@proseify.xyz
 - **Published in the official MCP registry:** `io.github.Dionisselami/proseify-mcp`
