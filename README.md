@@ -12,6 +12,8 @@ Give it a one-line premise. It picks the right genre recipe, pulls model passage
 
 [![Listed on mcpservers.org](https://mcpservers.org/badge.svg)](https://mcpservers.org/servers/dionisselami/proseify-mcp) [![M8ven Score](https://m8ven.ai/badge/mcp/dionisselami/proseify-mcp)](https://m8ven.ai/mcp/dionisselami-proseify-mcp-1eqk6e)
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-dionisselami-proseify-mcp-25ad6e66/badge.svg)](https://www.tensorblock.co/mcp/servers/github-dionisselami-proseify-mcp-25ad6e66)
+
 ---
 
 ## Why genre-before-prose matters
